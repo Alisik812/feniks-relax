@@ -390,19 +390,25 @@
             color: var(--text-muted);
         }
 
-        @media (max-width: 860px) {
-            nav {
-                display: none;
+        @media (max-width: 480px) {
+            .contra-wrap {
+                padding: 24px 16px;
             }
 
-            .hero-grid, .grid-3, .grid-2, .pills {
-                grid-template-columns: 1fr;
+                .contra-wrap h2 {
+                    font-size: 26px;
+                    word-break: break-word;
+                }
+
+            .sec-head h2 {
+                font-size: 30px;
             }
 
-            .hero h1 {
-                font-size: 40px;
+            .booking-box {
+                padding: 30px 18px;
             }
         }
+
         /* ИНТЕРАКТИВНАЯ АНИМАЦИЯ ИГЛЫ И ТРИГГЕРА */
         .needle-scene {
             position: relative;
