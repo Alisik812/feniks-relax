@@ -389,23 +389,61 @@
             font-size: 13px;
             color: var(--text-muted);
         }
+        /* ЖЕСТКАЯ АДАПТАЦИЯ ПОД ВСЕ МОБИЛЬНЫЕ БРАУЗЕРЫ */
+        @media (max-width: 1024px) {
+            nav {
+                display: none !important;
+            }
 
-        @media (max-width: 480px) {
+            .hero {
+                padding: 100px 0 50px !important;
+            }
+
+            .hero-grid {
+                display: flex !important;
+                flex-direction: column !important;
+                gap: 32px !important;
+            }
+
+                .hero-grid > div {
+                    width: 100% !important;
+                    max-width: 100% !important;
+                }
+
+            .needle-scene {
+                width: 100% !important;
+                height: 360px !important;
+                padding: 20px !important;
+            }
+
+            .scene-svg {
+                height: 250px !important;
+            }
+
+            .pills {
+                grid-template-columns: 1fr !important;
+            }
+
+            .grid-3,
+            .grid-2 {
+                grid-template-columns: 1fr !important;
+            }
+
             .contra-wrap {
-                padding: 24px 16px;
+                padding: 24px 16px !important;
             }
 
                 .contra-wrap h2 {
-                    font-size: 26px;
+                    font-size: 26px !important;
                     word-break: break-word;
                 }
 
             .sec-head h2 {
-                font-size: 30px;
+                font-size: 30px !important;
             }
 
             .booking-box {
-                padding: 30px 18px;
+                padding: 30px 18px !important;
             }
         }
 
